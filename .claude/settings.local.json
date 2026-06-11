@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_csv.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_csv2.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_csv3.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_csv4.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_excel2.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py inspect_excel3.py)",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py fletes_processor.py \"Cobro-Comercio-New_10062026143702.xlsx\" \"Panel Title-data-2026-06-10 16_05_17.csv\" --output \"test_output.xlsx\")",
+      "PowerShell($py = \"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\"; & $py fletes_processor.py \"Cobro-Comercio-New_10062026143702.xlsx\" \"Panel Title-data-2026-06-10 16_05_17.csv\")",
+      "Bash('C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe' -c ' *)",
+      "Bash(rm -f test_output.xlsx run_output.txt)",
+      "Bash(\"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\" fletes_processor.py \"Cobro-Comercio-New_10062026143702.xlsx\" \"nuevo_cartwheel.csv\" \"Panel Title-data-2026-06-10 16_05_17.csv\" --output \"test_output.xlsx\")"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+Llenar las columnas del excel: `FLETE` y `FLETE FEE`
+
+Extraer los datos de grafana https://grafana.tools.motoclickapp.com/d/dfifn0nbj241sf/motoclick-logs?orgId=1
+
+Filtrando por fecha `DATE` y buscando por `ID TCC` que es el id de pedido de motoclick.
+
+En caso de que el DSP es FIRST_DELIVERY filtrar en grafana:
+
+subcode: `order:create`order_id y luego extraer:
+
+`order_dsps_name` → `FLETE`
+
+`order_dsps_delivery_fee` → `FLETE FEE`
+
+En caso de CARTWHEEL Filtrar: 
+level: `external`
+subcode:`order:get`  y order_id y extraer:
+
+`driver_dsp_name` → `FLETE`
+`dsp_delivery_fee` → `FLETE FEE`
